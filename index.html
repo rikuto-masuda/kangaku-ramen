@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>関学前ラーメン 麺屋はじめ</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>麺屋はじめ</h1>
+                <p>関学前ラーメン</p>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#home">トップ</a></li>
+                    <li><a href="#menu">お品書き</a></li>
+                    <li><a href="#kodawari">はじめのこだわり</a></li>
+                    <li><a href="#info">店舗情報</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-image">
+                <img src="/placeholder.svg?height=400&width=600" alt="濃厚ラーメン">
+            </div>
+            <div class="hero-text">
+                <h2 class="catchphrase">胃袋、鷲掴み。</h2>
+                <p class="hero-description">関学のすぐ近くで、俺が一人で切り盛りしてるラーメン屋や。<br>学生さんに腹一杯になってほしくて、麺の大盛りは無料や！</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Announcement Section -->
+    <section class="announcement">
+        <div class="container">
+            <h3>🔥 お店からのお知らせ</h3>
+            <div id="announcement-content">
+                <p>本日も元気に営業中！美味しいラーメンでお待ちしております。</p>
+            </div>
+            <div class="admin-link">
+                <a href="#" id="admin-toggle">店長専用：お知らせ更新</a>
+            </div>
+            <div id="admin-panel" class="admin-panel hidden">
+                <textarea id="announcement-input" placeholder="お知らせを入力してください..."></textarea>
+                <div class="admin-buttons">
+                    <button id="save-announcement">更新</button>
+                    <button id="cancel-edit">キャンセル</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Strengths Section -->
+    <section class="strengths">
+        <div class="container">
+            <h3>麺屋はじめの3つの強み</h3>
+            <div class="strengths-grid">
+                <div class="strength-item">
+                    <div class="strength-icon">🍲</div>
+                    <h4>濃厚スープ</h4>
+                    <p>鶏ガラと豚骨を10時間煮込んだ、コラーゲンたっぷりの濃厚スープ</p>
+                </div>
+                <div class="strength-item">
+                    <div class="strength-icon">🍜</div>
+                    <h4>自家製麺</h4>
+                    <p>毎朝自分で打ってる自家製麺。コシがあって、スープとの絡みも抜群</p>
+                </div>
+                <div class="strength-item">
+                    <div class="strength-icon">🎓</div>
+                    <h4>学割大盛り無料</h4>
+                    <p>学生さんに腹一杯になってほしくて、麺の大盛りは無料サービス</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h3>お品書き</h3>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <img src="/placeholder.svg?height=200&width=300" alt="濃厚鶏白湯ラーメン">
+                    <div class="menu-info">
+                        <h4>濃厚鶏白湯ラーメン</h4>
+                        <p class="price">850円</p>
+                        <p>10時間煮込んだ濃厚な鶏白湯スープ</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="/placeholder.svg?height=200&width=300" alt="特製はじめちゃんラーメン">
+                    <div class="menu-info">
+                        <h4>特製はじめちゃんラーメン</h4>
+                        <p class="price">1,100円</p>
+                        <p>全部のせの贅沢な一杯</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="/placeholder.svg?height=200&width=300" alt="あっさり煮干し中華そば">
+                    <div class="menu-info">
+                        <h4>あっさり煮干し中華そば</h4>
+                        <p class="price">800円</p>
+                        <p>煮干しの旨味が効いたあっさりスープ</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="toppings">
+                <h4>トッピング</h4>
+                <div class="topping-list">
+                    <span>味玉 100円</span>
+                    <span>チャーシュー 250円</span>
+                </div>
+            </div>
+            
+            <div class="sides">
+                <h4>サイドメニュー</h4>
+                <div class="side-list">
+                    <span>白ごはん 150円</span>
+                    <span>名物チャーシュー丼 400円</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kodawari Section -->
+    <section id="kodawari" class="kodawari">
+        <div class="container">
+            <h3>はじめのこだわり</h3>
+            <div class="kodawari-content">
+                <div class="kodawari-item">
+                    <h4>スープについて</h4>
+                    <p>鶏ガラと豚骨を10時間以上煮込み、コラーゲンたっぷりの濃厚スープを作り上げています。毎日朝4時から仕込みを始め、一滴一滴に魂を込めています。学生さんに栄養をつけてもらいたい、そんな想いで作っています。</p>
+                </div>
+                <div class="kodawari-item">
+                    <h4>麺について</h4>
+                    <p>麺は毎朝手打ちで作る自家製麺。小麦粉の配合から水の温度まで、その日の気温や湿度に合わせて調整しています。コシがあって、スープとの絡みが抜群の麺を目指しています。大盛り無料なので、学生さんはお腹いっぱい食べてください。</p>
+                </div>
+                <div class="kodawari-item">
+                    <h4>チャーシューについて</h4>
+                    <p>豚バラ肉を秘伝のタレで3時間じっくり煮込んだ自慢のチャーシュー。口の中でとろけるような食感と、深い味わいが自慢です。一枚一枚丁寧に仕上げ、ラーメンの美味しさを引き立てる名脇役として愛されています。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Store Info Section -->
+    <section id="info" class="store-info">
+        <div class="container">
+            <h3>店舗情報・アクセス</h3>
+            <div class="info-content">
+                <div class="info-details">
+                    <div class="info-item">
+                        <h4>住所</h4>
+                        <p>兵庫県西宮市上ケ原一番町1-155</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>アクセス</h4>
+                        <p>阪急「甲東園」駅から徒歩15分<br>関学の正門から3分</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>営業時間</h4>
+                        <p>昼 11:30-14:30<br>夜 18:00-21:00</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>定休日</h4>
+                        <p>日曜日</p>
+                    </div>
+                </div>
+                <div class="map">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3276.8!2d135.3!3d34.7!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzTCsDQyJzAwLjAiTiAxMzXCsDE4JzAwLjAiRQ!5e0!3m2!1sja!2sjp!4v1234567890"
+                        width="100%" 
+                        height="300" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 関学前ラーメン 麺屋はじめ. All rights reserved.</p>
+            <p>常連の学生からは「はじめちゃん」って呼ばれとる、32歳脱サラ大将の店です。</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
